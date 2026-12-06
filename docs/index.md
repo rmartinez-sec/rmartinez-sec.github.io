@@ -23,13 +23,13 @@ CTFs also showed me exactly where I need to grow. Identifying the areas I strugg
 
 One of my favorite projects has been integrating an AI agent with a custom MCP (Model Context Protocol) server written in Python. The server lets the agent parse and analyze logs, so I can automate repetitive security tasks and focus on the investigation itself. It's been a fun way to combine scripting, AI, and security, and the possibilities are as wide as my creativity.
 
-## Contact
-
 ## Project: Network Administrator Home Lab (In Progress)
 
 I'm building a small enterprise network in VMware Workstation, modeled on a real municipal Network Administrator role. It uses a pfSense firewall routing five VLANs (Admin, Users, Servers, Voice, DMZ), plus Active Directory, DHCP/DNS, and monitoring and vulnerability scanning to come. I document each phase with what I built, why it matters, and screenshots of the results.
 
 [View the project on GitHub](https://github.com/rmartinez-sec/netadmin-lab)
+
+## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/richard-martinez-3a846630b)
 - [GitHub](https://github.com/rmartinez-sec)
